@@ -9,8 +9,6 @@ public class Task12_Q2 {
 
 	public static void main(String[] args) throws SQLException {
 		
-		//int empcode=1,empage=1,esalary=1;
-	
 		String db = "jdbc:mysql://localhost:3306/mysql_test";
 		
 		String sql_query = "insert into employee_info (empcode,empname,empage,esalary) values(?,?,?,?)";
@@ -54,3 +52,4 @@ public class Task12_Q2 {
 	}
 
 }
+
